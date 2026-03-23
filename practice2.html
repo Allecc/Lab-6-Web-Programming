@@ -1,0 +1,17 @@
+<html>
+<body>
+    <p id="text" style="border: 1px solid black;">Sample Text</p>
+    R: <input id="r"> G: <input id="g"> B: <input id="b"><br>
+    Border R: <input id="br"> G: <input id="bg"> B: <input id="bb"><br>
+    Width: <input id="w">
+    <button onclick="change()">Apply</button>
+    <script>
+        function change() {
+            var p = document.getElementById('text');
+            p.style.color = "rgb("+document.getElementById('r').value+","+document.getElementById('g').value+","+document.getElementById('b').value+")";
+            p.style.borderColor = "rgb("+document.getElementById('br').value+","+document.getElementById('bg').value+","+document.getElementById('bb').value+")";
+            p.style.borderWidth = document.getElementById('w').value + "px";
+        }
+    </script>
+</body>
+</html>
